@@ -3,8 +3,17 @@
   "name": "io.github.jcamara-oink/bebee-jobs-salaries",
   "title": "beBee Jobs & Salaries",
   "description": "99-country salaries, city purchasing power, skill premiums, jobs & local pros (13 read-only tools)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://bebee.com",
+  "icons": [
+    {
+      "src": "https://bebee.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/jcamara-oink/bebee-mcp-docs",
     "source": "github"

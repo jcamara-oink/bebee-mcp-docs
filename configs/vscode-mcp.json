@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "bebee-jobs-salaries": {
+      "type": "http",
+      "url": "https://bebee.com/mcp"
+    }
+  }
+}

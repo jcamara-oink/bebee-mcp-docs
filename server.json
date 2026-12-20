@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jcamara-oink/bebee-jobs-salaries",
+  "title": "beBee Jobs & Salaries",
+  "description": "99-country salaries, city purchasing power, skill premiums, jobs & local pros (13 read-only tools)",
+  "version": "1.0.0",
+  "websiteUrl": "https://bebee.com",
+  "repository": {
+    "url": "https://github.com/jcamara-oink/bebee-mcp-docs",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bebee.com/mcp"
+    }
+  ]
+}

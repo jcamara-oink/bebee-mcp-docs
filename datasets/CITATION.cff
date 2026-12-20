@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite this dataset when reusing the benchmarks."
+title: "beBee Global Salary & Skills Index 2026"
+authors:
+  - name: beBee
+    website: https://bebee.com
+url: https://bebee.com/es/research/global-salary-skills-index-2026
+license: CC-BY-4.0

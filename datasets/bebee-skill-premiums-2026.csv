@@ -1,0 +1,236 @@
+skill,category,premium_percent,avg_salary_usd,source_url
+Python,programming,15,125000,https://bebee.com/us/salaries
+JavaScript,programming,10,110000,https://bebee.com/us/salaries
+TypeScript,programming,18,120000,https://bebee.com/us/salaries
+Java,programming,12,118000,https://bebee.com/us/salaries
+Go,programming,22,135000,https://bebee.com/us/salaries
+Rust,programming,25,140000,https://bebee.com/us/salaries
+C++,programming,15,125000,https://bebee.com/us/salaries
+C#,programming,12,115000,https://bebee.com/us/salaries
+Swift,programming,15,125000,https://bebee.com/us/salaries
+Kotlin,programming,16,122000,https://bebee.com/us/salaries
+PHP,programming,5,95000,https://bebee.com/us/salaries
+Ruby,programming,10,115000,https://bebee.com/us/salaries
+Scala,programming,20,138000,https://bebee.com/us/salaries
+R,programming,12,110000,https://bebee.com/us/salaries
+SQL,programming,8,105000,https://bebee.com/us/salaries
+Solidity,programming,30,150000,https://bebee.com/us/salaries
+Dart,programming,12,108000,https://bebee.com/us/salaries
+Elixir,programming,18,128000,https://bebee.com/us/salaries
+Lua,programming,8,105000,https://bebee.com/us/salaries
+Haskell,programming,22,135000,https://bebee.com/us/salaries
+Zig,programming,20,132000,https://bebee.com/us/salaries
+React,frameworks,12,118000,https://bebee.com/us/salaries
+Next.js,frameworks,15,122000,https://bebee.com/us/salaries
+Angular,frameworks,8,112000,https://bebee.com/us/salaries
+Vue.js,frameworks,10,110000,https://bebee.com/us/salaries
+Node.js,frameworks,12,115000,https://bebee.com/us/salaries
+Django,frameworks,12,115000,https://bebee.com/us/salaries
+Spring Boot,frameworks,14,120000,https://bebee.com/us/salaries
+.NET,frameworks,10,112000,https://bebee.com/us/salaries
+Laravel,frameworks,5,92000,https://bebee.com/us/salaries
+Flutter,frameworks,12,108000,https://bebee.com/us/salaries
+React Native,frameworks,10,112000,https://bebee.com/us/salaries
+FastAPI,frameworks,15,120000,https://bebee.com/us/salaries
+Svelte,frameworks,12,115000,https://bebee.com/us/salaries
+Astro,frameworks,10,112000,https://bebee.com/us/salaries
+AWS,cloud,18,135000,https://bebee.com/us/salaries
+Azure,cloud,16,130000,https://bebee.com/us/salaries
+Google Cloud,cloud,16,132000,https://bebee.com/us/salaries
+Kubernetes,cloud,22,140000,https://bebee.com/us/salaries
+Docker,cloud,12,120000,https://bebee.com/us/salaries
+Terraform,cloud,20,138000,https://bebee.com/us/salaries
+Ansible,cloud,12,118000,https://bebee.com/us/salaries
+Pulumi,cloud,18,132000,https://bebee.com/us/salaries
+Machine Learning,ai_ml,25,150000,https://bebee.com/us/salaries
+Deep Learning,ai_ml,30,162000,https://bebee.com/us/salaries
+NLP,ai_ml,28,158000,https://bebee.com/us/salaries
+LLMs / GenAI,ai_ml,40,185000,https://bebee.com/us/salaries
+Computer Vision,ai_ml,25,148000,https://bebee.com/us/salaries
+MLOps,ai_ml,22,142000,https://bebee.com/us/salaries
+TensorFlow,ai_ml,18,135000,https://bebee.com/us/salaries
+PyTorch,ai_ml,22,142000,https://bebee.com/us/salaries
+Prompt Engineering,ai_ml,15,120000,https://bebee.com/us/salaries
+RAG / Vector DBs,ai_ml,25,145000,https://bebee.com/us/salaries
+Apache Spark,data,18,135000,https://bebee.com/us/salaries
+Snowflake,data,20,138000,https://bebee.com/us/salaries
+Elasticsearch,data,14,125000,https://bebee.com/us/salaries
+MongoDB,data,10,118000,https://bebee.com/us/salaries
+PostgreSQL,data,12,120000,https://bebee.com/us/salaries
+Redis,data,10,118000,https://bebee.com/us/salaries
+Power BI,data,8,95000,https://bebee.com/us/salaries
+Tableau,data,8,98000,https://bebee.com/us/salaries
+dbt,data,18,130000,https://bebee.com/us/salaries
+Apache Kafka,data,18,135000,https://bebee.com/us/salaries
+CI/CD,devops,12,125000,https://bebee.com/us/salaries
+Linux,devops,10,118000,https://bebee.com/us/salaries
+GitHub Actions,devops,8,112000,https://bebee.com/us/salaries
+GitLab CI,devops,8,110000,https://bebee.com/us/salaries
+Jenkins,devops,5,105000,https://bebee.com/us/salaries
+ArgoCD,devops,15,130000,https://bebee.com/us/salaries
+Prometheus,devops,12,125000,https://bebee.com/us/salaries
+Penetration Testing,security,22,130000,https://bebee.com/us/salaries
+SOC / SIEM,security,18,118000,https://bebee.com/us/salaries
+Cloud Security,security,28,150000,https://bebee.com/us/salaries
+CISSP,security,22,135000,https://bebee.com/us/salaries
+Zero Trust,security,20,138000,https://bebee.com/us/salaries
+AppSec / SAST,security,18,128000,https://bebee.com/us/salaries
+Figma,design,8,95000,https://bebee.com/us/salaries
+Adobe Creative Suite,design,5,85000,https://bebee.com/us/salaries
+Motion Design,design,12,92000,https://bebee.com/us/salaries
+Design Systems,design,12,105000,https://bebee.com/us/salaries
+Prototyping (Framer),design,10,98000,https://bebee.com/us/salaries
+Agile / Scrum,management,8,105000,https://bebee.com/us/salaries
+PMP,management,10,108000,https://bebee.com/us/salaries
+SAFe,management,12,112000,https://bebee.com/us/salaries
+OKRs,management,5,95000,https://bebee.com/us/salaries
+Lean Six Sigma,management,8,98000,https://bebee.com/us/salaries
+Google Ads,marketing,5,75000,https://bebee.com/us/salaries
+SEO,marketing,8,78000,https://bebee.com/us/salaries
+HubSpot,marketing,5,72000,https://bebee.com/us/salaries
+Salesforce,marketing,15,105000,https://bebee.com/us/salaries
+Google Analytics,marketing,5,72000,https://bebee.com/us/salaries
+Marketing Automation,marketing,8,82000,https://bebee.com/us/salaries
+Financial Modeling,finance,15,115000,https://bebee.com/us/salaries
+Bloomberg Terminal,finance,12,110000,https://bebee.com/us/salaries
+Risk Management,finance,12,108000,https://bebee.com/us/salaries
+Quantitative Analysis,finance,22,145000,https://bebee.com/us/salaries
+Blockchain/DeFi,finance,18,135000,https://bebee.com/us/salaries
+FP&A,finance,10,105000,https://bebee.com/us/salaries
+English (non-native),languages,15,,https://bebee.com/us/salaries
+Mandarin,languages,10,,https://bebee.com/us/salaries
+German,languages,8,,https://bebee.com/us/salaries
+French,languages,6,,https://bebee.com/us/salaries
+Arabic,languages,10,,https://bebee.com/us/salaries
+Japanese,languages,8,,https://bebee.com/us/salaries
+Spanish,languages,5,,https://bebee.com/us/salaries
+Portuguese,languages,5,,https://bebee.com/us/salaries
+Leadership,soft_skills,15,,https://bebee.com/us/salaries
+Communication,soft_skills,8,,https://bebee.com/us/salaries
+Problem Solving,soft_skills,10,,https://bebee.com/us/salaries
+Negotiation,soft_skills,12,,https://bebee.com/us/salaries
+Remote Collaboration,soft_skills,5,,https://bebee.com/us/salaries
+Cross-functional,soft_skills,8,,https://bebee.com/us/salaries
+AWS Solutions Architect,certifications,20,145000,https://bebee.com/us/salaries
+AWS DevOps Pro,certifications,18,140000,https://bebee.com/us/salaries
+GCP Professional,certifications,18,142000,https://bebee.com/us/salaries
+Azure Solutions Architect,certifications,18,140000,https://bebee.com/us/salaries
+CKA (Kubernetes),certifications,15,135000,https://bebee.com/us/salaries
+CFA,certifications,18,130000,https://bebee.com/us/salaries
+CPA,certifications,12,95000,https://bebee.com/us/salaries
+PMP Certification,certifications,10,108000,https://bebee.com/us/salaries
+Git,tools,5,105000,https://bebee.com/us/salaries
+Jira,tools,3,95000,https://bebee.com/us/salaries
+VS Code,tools,2,100000,https://bebee.com/us/salaries
+Postman,tools,3,98000,https://bebee.com/us/salaries
+Grafana,tools,10,118000,https://bebee.com/us/salaries
+Datadog,tools,12,125000,https://bebee.com/us/salaries
+Notion,tools,2,90000,https://bebee.com/us/salaries
+Confluence,tools,2,92000,https://bebee.com/us/salaries
+Slack Integrations,tools,3,95000,https://bebee.com/us/salaries
+Terraform Cloud,tools,14,132000,https://bebee.com/us/salaries
+New Relic,tools,8,118000,https://bebee.com/us/salaries
+Clinical Research,healthcare,18,95000,https://bebee.com/us/salaries
+EMR/EHR Systems,healthcare,12,82000,https://bebee.com/us/salaries
+Patient Care,healthcare,5,65000,https://bebee.com/us/salaries
+HIPAA Compliance,healthcare,14,88000,https://bebee.com/us/salaries
+Nursing (RN),healthcare,8,80000,https://bebee.com/us/salaries
+Pharmacy,healthcare,15,128000,https://bebee.com/us/salaries
+Medical Imaging,healthcare,16,78000,https://bebee.com/us/salaries
+Physical Therapy,healthcare,10,92000,https://bebee.com/us/salaries
+Medical Coding (ICD-10),healthcare,10,58000,https://bebee.com/us/salaries
+Telemedicine,healthcare,12,85000,https://bebee.com/us/salaries
+Contract Law,legal,20,135000,https://bebee.com/us/salaries
+Litigation,legal,22,140000,https://bebee.com/us/salaries
+Regulatory Compliance,legal,18,105000,https://bebee.com/us/salaries
+Intellectual Property Law,legal,25,160000,https://bebee.com/us/salaries
+Employment Law,legal,18,125000,https://bebee.com/us/salaries
+Corporate Law,legal,22,155000,https://bebee.com/us/salaries
+GDPR / Data Privacy,legal,20,115000,https://bebee.com/us/salaries
+Risk Management,finance,20,125000,https://bebee.com/us/salaries
+Derivatives Trading,finance,28,175000,https://bebee.com/us/salaries
+IFRS / GAAP,finance,14,95000,https://bebee.com/us/salaries
+Anti-Money Laundering (AML),finance,16,95000,https://bebee.com/us/salaries
+CFA / Investment Analysis,finance,22,130000,https://bebee.com/us/salaries
+Actuarial Science,finance,24,120000,https://bebee.com/us/salaries
+Blockchain / DeFi,finance,25,155000,https://bebee.com/us/salaries
+Tax Planning,finance,15,105000,https://bebee.com/us/salaries
+Treasury Management,finance,18,115000,https://bebee.com/us/salaries
+OSHA Safety,construction,12,78000,https://bebee.com/us/salaries
+BIM (Building Information Modeling),construction,18,88000,https://bebee.com/us/salaries
+Project Estimation,construction,14,85000,https://bebee.com/us/salaries
+Heavy Equipment Operation,construction,10,55000,https://bebee.com/us/salaries
+AutoCAD,construction,10,72000,https://bebee.com/us/salaries
+Structural Engineering,construction,16,92000,https://bebee.com/us/salaries
+HVAC Systems,construction,12,62000,https://bebee.com/us/salaries
+Green Building / LEED,construction,14,82000,https://bebee.com/us/salaries
+Curriculum Development,education,8,68000,https://bebee.com/us/salaries
+EdTech,education,14,85000,https://bebee.com/us/salaries
+Special Education,education,8,62000,https://bebee.com/us/salaries
+STEM Education,education,10,72000,https://bebee.com/us/salaries
+Corporate Training,education,12,78000,https://bebee.com/us/salaries
+SAP,supply_chain,18,110000,https://bebee.com/us/salaries
+Procurement,supply_chain,12,85000,https://bebee.com/us/salaries
+Six Sigma,supply_chain,15,95000,https://bebee.com/us/salaries
+Lean Manufacturing,supply_chain,14,90000,https://bebee.com/us/salaries
+Inventory Management,supply_chain,10,72000,https://bebee.com/us/salaries
+Logistics Optimization,supply_chain,14,82000,https://bebee.com/us/salaries
+Quality Management (ISO 9001),supply_chain,12,82000,https://bebee.com/us/salaries
+Content Marketing,marketing,10,78000,https://bebee.com/us/salaries
+Growth Hacking,marketing,18,105000,https://bebee.com/us/salaries
+PPC / Google Ads,marketing,12,78000,https://bebee.com/us/salaries
+Social Media Marketing,marketing,8,65000,https://bebee.com/us/salaries
+Email Marketing,marketing,8,68000,https://bebee.com/us/salaries
+Brand Management,marketing,14,95000,https://bebee.com/us/salaries
+Marketing Analytics,marketing,14,88000,https://bebee.com/us/salaries
+Public Relations,marketing,10,72000,https://bebee.com/us/salaries
+Talent Acquisition,hr,12,82000,https://bebee.com/us/salaries
+HRIS / Workday,hr,15,92000,https://bebee.com/us/salaries
+Benefits Administration,hr,10,72000,https://bebee.com/us/salaries
+Organizational Development,hr,14,95000,https://bebee.com/us/salaries
+Labor Relations,hr,12,88000,https://bebee.com/us/salaries
+"DEI (Diversity, Equity & Inclusion)",hr,12,85000,https://bebee.com/us/salaries
+Payroll Management,hr,8,65000,https://bebee.com/us/salaries
+People Analytics,hr,18,105000,https://bebee.com/us/salaries
+Project Management (PMP),management,14,105000,https://bebee.com/us/salaries
+Business Analysis,management,12,92000,https://bebee.com/us/salaries
+Strategic Planning,management,18,130000,https://bebee.com/us/salaries
+Stakeholder Management,soft_skills,12,,https://bebee.com/us/salaries
+Negotiation,soft_skills,14,,https://bebee.com/us/salaries
+Public Speaking,soft_skills,10,,https://bebee.com/us/salaries
+Critical Thinking,soft_skills,10,,https://bebee.com/us/salaries
+Spanish,languages,10,,https://bebee.com/us/salaries
+Mandarin Chinese,languages,18,,https://bebee.com/us/salaries
+German,languages,12,,https://bebee.com/us/salaries
+French,languages,10,,https://bebee.com/us/salaries
+Japanese,languages,15,,https://bebee.com/us/salaries
+Arabic,languages,14,,https://bebee.com/us/salaries
+Google Analytics 4,marketing,10,82000,https://bebee.com/us/salaries
+CRM (HubSpot/Salesforce),marketing,12,85000,https://bebee.com/us/salaries
+Welding,construction,10,52000,https://bebee.com/us/salaries
+Electrical Wiring,construction,10,60000,https://bebee.com/us/salaries
+Plumbing,construction,8,58000,https://bebee.com/us/salaries
+Renewable Energy,construction,16,82000,https://bebee.com/us/salaries
+Demand Forecasting,supply_chain,14,88000,https://bebee.com/us/salaries
+Oracle ERP,supply_chain,16,108000,https://bebee.com/us/salaries
+Product Management,management,18,130000,https://bebee.com/us/salaries
+Executive Coaching,management,20,120000,https://bebee.com/us/salaries
+Biotechnology,healthcare,20,105000,https://bebee.com/us/salaries
+Medical Devices,healthcare,18,98000,https://bebee.com/us/salaries
+Mental Health Counseling,healthcare,8,58000,https://bebee.com/us/salaries
+Occupational Health,healthcare,12,82000,https://bebee.com/us/salaries
+Supply Chain Finance,finance,16,98000,https://bebee.com/us/salaries
+ESG / Sustainability Reporting,finance,16,95000,https://bebee.com/us/salaries
+Instructional Design,education,10,75000,https://bebee.com/us/salaries
+Data Entry,tools,2,38000,https://bebee.com/us/salaries
+Microsoft 365,tools,5,55000,https://bebee.com/us/salaries
+Excel (Advanced),tools,10,72000,https://bebee.com/us/salaries
+Jira / Confluence,tools,6,95000,https://bebee.com/us/salaries
+Customer Success,marketing,10,78000,https://bebee.com/us/salaries
+UX Research,design,14,105000,https://bebee.com/us/salaries
+Design Systems,design,15,110000,https://bebee.com/us/salaries
+Motion Design,design,12,85000,https://bebee.com/us/salaries
+Video Production,design,10,68000,https://bebee.com/us/salaries
+3D Modeling,design,14,78000,https://bebee.com/us/salaries
+Compliance Auditing,legal,14,92000,https://bebee.com/us/salaries
+Environmental Law,legal,16,120000,https://bebee.com/us/salaries

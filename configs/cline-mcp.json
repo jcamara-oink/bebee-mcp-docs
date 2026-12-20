@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "bebee-jobs-salaries": {
+      "type": "streamableHttp",
+      "url": "https://bebee.com/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

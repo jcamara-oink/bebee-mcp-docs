@@ -1,27 +1,62 @@
 # beBee Jobs & Salaries — Public Remote MCP Server & Open Labor Market Data (99 Countries)
 
-Official public documentation, client configs, and **CC BY 4.0 Open Labor Market Data (2026)** for **beBee Jobs & Salaries**, operated by **BEBEE PLATFORM SL** (`https://bebee.com`).
+[![beBee Jobs & Salaries MCP connector](https://glama.ai/mcp/connectors/io.github.jcamara-oink/bebee-jobs-salaries/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jcamara-oink/bebee-jobs-salaries)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=beBee%20Jobs%20%26%20Salaries&connectorUrl=https%3A%2F%2Fbebee.com%2Fmcp)
 
+Official public documentation, 1-click client configs, and **CC BY 4.0 Open Labor Market Data (2026)** for **beBee Jobs & Salaries**, operated by **BEBEE PLATFORM SL** (`https://bebee.com`).
+
+- **Public AI Apps Hub:** https://bebee.com/ai-apps
 - **Remote MCP Endpoint (Streamable HTTP):** `https://bebee.com/mcp`
-- **Authentication:** None required (public, read-only, zero PII, zero cookies)
-- **Tools:** **13 live read-only tools** across **99 countries** (including `us`, `es`, `gb`, `de`, `fr`, `mx`, `br`, `pt`, `ao`, `ca`, `au`, `jp`, `in`, and 86 more)
-- **OpenAPI 3.1 Spec (Custom GPTs / Copilot / Gemini):** `https://bebee.com/api/ai/openapi.json`
-- **NLWeb Ask Endpoint:** `https://bebee.com/api/nlweb/ask`
-- **Grok / Agent Live Data Feed (JSON & Atom):** `https://bebee.com/api/ai/grok-feed` (`?format=atom`)
-- **Discovery Manifests:** `https://bebee.com/.well-known/mcp.json` · `https://bebee.com/.well-known/agent.json` · `https://bebee.com/llms.txt`
+- **Official MCP Registry:** [`io.github.jcamara-oink/bebee-jobs-salaries`](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.jcamara-oink/bebee-jobs-salaries) (`v1.0.1`)
+- **Authentication:** None required (public, read-only, Zero-PII, zero cookies)
+- **Tools:** **13 live read-only tools** across **99 countries** (including `us`, `es`, `gb`, `de`, `fr`, `mx`, `br`, `pt`, `ao`, `ca`, `au`, `jp`, `in`, and 86 more) and **41 languages**
+- **Open Datasets Catalog (CC BY 4.0):** https://bebee.com/api/ai/datasets/index.json
+- **OpenAPI 3.1 Spec (Custom GPTs / Copilot / Gemini):** https://bebee.com/api/ai/openapi.json
+- **NLWeb Ask Endpoint:** https://bebee.com/api/nlweb/ask
+- **A2A Agent Card:** https://bebee.com/.well-known/agent.json
+- **Grok / Agent Live Data Feed (JSON & Atom):** https://bebee.com/api/ai/grok-feed (`?format=atom`)
+- **Discovery Manifests:** https://bebee.com/.well-known/mcp.json · https://bebee.com/.well-known/agent.json · https://bebee.com/llms.txt
 
 ---
 
 ## Quick Connect (1-Minute Setup)
 
-### Claude Desktop / Claude.ai / Claude Code
-- **Claude.ai Connectors Directory:** Search **`beBee Jobs & Salaries`** or add Custom Remote MCP URL `https://bebee.com/mcp` (Auth: None).
+Ready-to-paste client configs are in [`configs/`](./configs/):
+
+| Client | Transport / Method | Ready-to-Use Config |
+|---|---|---|
+| **ChatGPT** | Native Remote MCP (`https://bebee.com/mcp`) or Custom GPT Actions (OpenAPI 3.1) | [`configs/chatgpt-custom-gpt.md`](./configs/chatgpt-custom-gpt.md) |
+| **Claude (Claude.ai / Desktop / Code)** | Custom Connector (`https://bebee.com/mcp`) or `mcp-remote` | [`configs/claude-desktop.json`](./configs/claude-desktop.json) |
+| **Cursor** | Streamable HTTP (`~/.cursor/mcp.json` or `.cursor/mcp.json`) | [`configs/cursor-mcp.json`](./configs/cursor-mcp.json) |
+| **VS Code / GitHub Copilot** | Streamable HTTP (`.vscode/mcp.json`) | [`configs/vscode-mcp.json`](./configs/vscode-mcp.json) |
+| **Windsurf** | Streamable HTTP (`~/.codeium/windsurf/mcp_config.json`) | [`configs/windsurf-mcp.json`](./configs/windsurf-mcp.json) |
+| **Cline** | Streamable HTTP (`cline_mcp_settings.json`) | [`configs/cline-mcp.json`](./configs/cline-mcp.json) |
+
+### ChatGPT / OpenAI Custom GPTs & Agents SDK
+- **Remote MCP Connector:** Endpoint `https://bebee.com/mcp` (`streamable-http`, `auth: none`).
+- **Custom GPT Actions (OpenAPI 3.1):** Import `https://bebee.com/api/ai/openapi.json` (Privacy Policy: `https://bebee.com/us/privacy`). Full 1-minute setup with system instructions and 4 conversation starters in [`configs/chatgpt-custom-gpt.md`](./configs/chatgpt-custom-gpt.md).
+- **Reviewer Walkthrough Video (62s HD, live MCP session):** [`bebee-mcp-walkthrough-2026.mp4`](https://github.com/jcamara-oink/bebee-mcp-docs/releases/download/v1.0.0/bebee-mcp-walkthrough-2026.mp4)
+
+### Claude (Claude.ai / Claude Desktop / Claude Code)
+- **Claude.ai / Claude Desktop Custom Connector (direct URL):** Click **Add to Claude** above, or open **Settings → Connectors → Add Custom Connector** with URL `https://bebee.com/mcp` (Auth: None).
+- **Claude Desktop (`claude_desktop_config.json` via `mcp-remote`):** copy [`configs/claude-desktop.json`](./configs/claude-desktop.json):
+  ```json
+  {
+    "mcpServers": {
+      "bebee-jobs-salaries": {
+        "command": "npx",
+        "args": ["-y", "mcp-remote", "https://bebee.com/mcp"]
+      }
+    }
+  }
+  ```
 - **Claude Code CLI:**
   ```bash
   claude mcp add --transport http bebee-jobs-salaries https://bebee.com/mcp
   ```
 
 ### Cursor (`~/.cursor/mcp.json` or `.cursor/mcp.json`)
+Copy [`configs/cursor-mcp.json`](./configs/cursor-mcp.json):
 ```json
 {
   "mcpServers": {
@@ -33,6 +68,7 @@ Official public documentation, client configs, and **CC BY 4.0 Open Labor Market
 ```
 
 ### VS Code / GitHub Copilot (`.vscode/mcp.json`)
+Copy [`configs/vscode-mcp.json`](./configs/vscode-mcp.json):
 ```json
 {
   "servers": {
@@ -44,10 +80,32 @@ Official public documentation, client configs, and **CC BY 4.0 Open Labor Market
 }
 ```
 
-### ChatGPT / OpenAI Agents SDK
-- **Endpoint:** `https://bebee.com/mcp` (`streamable-http`, `auth: none`).
-- **Reviewer Walkthrough Video (62s HD, live MCP session):**
-  [`bebee-mcp-walkthrough-2026.mp4`](https://github.com/jcamara-oink/bebee-mcp-docs/releases/download/v1.0.0/bebee-mcp-walkthrough-2026.mp4)
+### Windsurf (`~/.codeium/windsurf/mcp_config.json`)
+Copy [`configs/windsurf-mcp.json`](./configs/windsurf-mcp.json):
+```json
+{
+  "mcpServers": {
+    "bebee-jobs-salaries": {
+      "serverUrl": "https://bebee.com/mcp"
+    }
+  }
+}
+```
+
+### Cline (`cline_mcp_settings.json`)
+Copy [`configs/cline-mcp.json`](./configs/cline-mcp.json):
+```json
+{
+  "mcpServers": {
+    "bebee-jobs-salaries": {
+      "type": "streamableHttp",
+      "url": "https://bebee.com/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
 
 ---
 
@@ -84,7 +142,7 @@ curl -sS -X POST https://bebee.com/mcp \
 
 ## Open Labor Market Datasets (CC BY 4.0)
 
-This repository also mirrors beBee's **Global Salary & Skills Benchmarks 2026** open data package under **Creative Commons Attribution 4.0 International (CC BY 4.0)** inside [`datasets/`](./datasets/):
+This repository mirrors beBee's **Global Salary & Skills Benchmarks 2026** open data package under **Creative Commons Attribution 4.0 International (CC BY 4.0)** inside [`datasets/`](./datasets/) (live catalog JSON: https://bebee.com/api/ai/datasets/index.json):
 
 - [`datasets/bebee-global-salary-benchmarks-2026.csv`](./datasets/bebee-global-salary-benchmarks-2026.csv)
 - [`datasets/bebee-skill-premiums-2026.csv`](./datasets/bebee-skill-premiums-2026.csv)
@@ -92,7 +150,7 @@ This repository also mirrors beBee's **Global Salary & Skills Benchmarks 2026** 
 - [`datasets/CITATION.cff`](./datasets/CITATION.cff)
 
 ### Legal, Support & Attribution
-- Website: https://bebee.com
+- Website & AI Hub: https://bebee.com · https://bebee.com/ai-apps
 - Methodology: https://bebee.com/us/methodology
 - Support: https://bebee.com/us/help
 - Privacy Policy: https://bebee.com/us/privacy

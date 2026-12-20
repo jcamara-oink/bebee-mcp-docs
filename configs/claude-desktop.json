@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "bebee-jobs-salaries": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://bebee.com/mcp"
+      ]
+    }
+  }
+}

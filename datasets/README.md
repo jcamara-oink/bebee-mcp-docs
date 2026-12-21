@@ -29,7 +29,7 @@ configs:
 
 ## Citation
 
-Cite [beBee, beBee Global Salary & Skills Index 2026](https://bebee.com/es/research/global-salary-skills-index-2026) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Cite [beBee, beBee Global Salary & Skills Index 2026](https://bebee.com/us/research/global-salary-skills-index-2026) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Retain attribution and source links, indicate changes and include the version DOI when assigned.
 See CITATION.cff for citation metadata and datapackage.json for the CSV inventory.
 

@@ -1,11 +1,16 @@
 # beBee Jobs & Salaries — Public Remote MCP Server & Open Labor Market Data (99 Countries)
 
+<img src="./assets/bebee-mcp-icon-400.png" alt="beBee Jobs & Salaries MCP icon" width="72" height="72" align="right" />
+
 [![beBee Jobs & Salaries MCP connector](https://glama.ai/mcp/connectors/io.github.jcamara-oink/bebee-jobs-salaries/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jcamara-oink/bebee-jobs-salaries)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=beBee%20Jobs%20%26%20Salaries&connectorUrl=https%3A%2F%2Fbebee.com%2Fmcp)
 
 Official public documentation, 1-click client configs, and **CC BY 4.0 Open Labor Market Data (2026)** for **beBee Jobs & Salaries**, operated by **BEBEE PLATFORM SL** (`https://bebee.com`).
 
 - **Public AI Apps Hub:** https://bebee.com/ai-apps
+- **Global Salary & Skills Index 2026 (Research & Open Data):** https://bebee.com/us/research/global-salary-skills-index-2026
+- **LLM / Automated Install Guide:** [`llms-install.md`](./llms-install.md)
+- **Official 400×400 PNG Icon:** [`assets/bebee-mcp-icon-400.png`](./assets/bebee-mcp-icon-400.png)
 - **Remote MCP Endpoint (Streamable HTTP):** `https://bebee.com/mcp`
 - **Official MCP Registry:** [`io.github.jcamara-oink/bebee-jobs-salaries`](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.jcamara-oink/bebee-jobs-salaries) (`v1.0.1`)
 - **Authentication:** None required (public, read-only, Zero-PII, zero cookies)
@@ -142,7 +147,7 @@ curl -sS -X POST https://bebee.com/mcp \
 
 ## Open Labor Market Datasets (CC BY 4.0)
 
-This repository mirrors beBee's **Global Salary & Skills Benchmarks 2026** open data package under **Creative Commons Attribution 4.0 International (CC BY 4.0)** inside [`datasets/`](./datasets/) (live catalog JSON: https://bebee.com/api/ai/datasets/index.json):
+This repository mirrors beBee's **Global Salary & Skills Index 2026** ([research page](https://bebee.com/us/research/global-salary-skills-index-2026)) open data package under **Creative Commons Attribution 4.0 International (CC BY 4.0)** inside [`datasets/`](./datasets/) (live catalog JSON: https://bebee.com/api/ai/datasets/index.json):
 
 - [`datasets/bebee-global-salary-benchmarks-2026.csv`](./datasets/bebee-global-salary-benchmarks-2026.csv)
 - [`datasets/bebee-skill-premiums-2026.csv`](./datasets/bebee-skill-premiums-2026.csv)

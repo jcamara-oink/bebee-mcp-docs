@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: dataset
+message: "If you use beBee Jobs & Salaries MCP or the Global Salary & Skills Index 2026 datasets, please cite this work."
+title: "beBee Jobs & Salaries MCP & Global Salary & Skills Index 2026"
+version: "1.0.1"
+date-released: "2026-12-21"
+license: CC-BY-4.0
+url: "https://bebee.com/ai-apps"
+repository-code: "https://github.com/jcamara-oink/bebee-mcp-docs"
+authors:
+  - name: "beBee"
+    website: "https://bebee.com"
+keywords:
+  - mcp
+  - model-context-protocol
+  - salaries
+  - labor-market
+  - skills-premium
+  - purchasing-power
+  - open-data
+  - cc-by-4.0

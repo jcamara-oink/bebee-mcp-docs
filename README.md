@@ -147,7 +147,32 @@ curl -sS -X POST https://bebee.com/mcp \
 
 ## Open Labor Market Datasets (CC BY 4.0)
 
-This repository mirrors beBee's **Global Salary & Skills Index 2026** ([research page](https://bebee.com/us/research/global-salary-skills-index-2026)) open data package under **Creative Commons Attribution 4.0 International (CC BY 4.0)** inside [`datasets/`](./datasets/) (live catalog JSON: https://bebee.com/api/ai/datasets/index.json):
+### Observed Salary Benchmarks v2 (`2.0.0-observed`, LIVE 2026-12-22)
+
+- **Zenodo v2 DOI:** [`10.5281/zenodo.25527758`](https://doi.org/10.5281/zenodo.25527758) (record: [zenodo.org/records/25527758](https://zenodo.org/records/25527758))
+- **Zenodo Concept DOI (always latest):** [`10.5281/zenodo.25495569`](https://doi.org/10.5281/zenodo.25495569)
+- **Hugging Face Mirror (CC BY 4.0):** [`bebeeplatform/bebee-global-salary-skills-index-2026`](https://huggingface.co/datasets/bebeeplatform/bebee-global-salary-skills-index-2026)
+- **Coverage & Honesty:** **191,964** explicit annual advertised minimum job postings across **99/99** portal markets (incl. `PT` and `AO`, 286 country/currency rows): **47** observed (`n >= 20`), **37** observed in native currency, **46** insufficient sample (`null`), **6** no observed data yet (`null`). `containsFallback: false` — zero modeled, imputed, or synthetic estimates. Cutoff: `2026-12-22`.
+- **v2 Files in [`datasets/`](./datasets/):**
+  - [`datasets/observed-salaries-by-country-v2.csv`](./datasets/observed-salaries-by-country-v2.csv) — flat CSV matching JSON rows verbatim
+  - [`datasets/observed-salaries-by-country-v2.json`](./datasets/observed-salaries-by-country-v2.json) — structured JSON with full metadata and coverage status for all 99 markets
+  - [`datasets/README-v2.md`](./datasets/README-v2.md) — auto-generated methodology & data quality notes
+
+### Live Agentic & Machine-Readable Endpoints
+
+| Endpoint | Purpose |
+|---|---|
+| `https://bebee.com/mcp` | Streamable HTTP remote MCP server (13 read-only tools, Auth: None) |
+| `https://bebee.com/api/ai/openapi.json` | OpenAPI 3.1 specification (CORS `*`, Custom GPT Actions) |
+| `https://bebee.com/api/ai/datasets/index.json` | Live CC BY 4.0 dataset catalog JSON |
+| `https://bebee.com/api/ai/grok-feed` | Live structured feed for Grok / real-time AI consumers |
+| `https://bebee.com/api/nlweb/ask` | NLWeb natural-language query endpoint |
+| `https://bebee.com/.well-known/agent.json` | A2A Agent Card |
+| `https://bebee.com/llms.txt` | Canonical `llms.txt` AI discovery guide |
+
+### Legacy v1 Benchmark Files & Package Metadata
+
+Preserved in [`datasets/`](./datasets/) so existing external links remain unbroken ([research page](https://bebee.com/us/research/global-salary-skills-index-2026)):
 
 - [`datasets/bebee-global-salary-benchmarks-2026.csv`](./datasets/bebee-global-salary-benchmarks-2026.csv)
 - [`datasets/bebee-skill-premiums-2026.csv`](./datasets/bebee-skill-premiums-2026.csv)

@@ -1,9 +1,33 @@
 cff-version: 1.2.0
 type: dataset
-message: "Please cite this dataset when reusing the benchmarks."
-title: "beBee Global Salary & Skills Index 2026"
+message: "Please cite this dataset when reusing the beBee Observed Salary Benchmarks v2."
+title: "beBee Observed Salary Benchmarks v2 (Explicit Annual Advertised Minimum)"
+version: "2.0.0-observed"
+date-released: "2026-12-22"
+doi: 10.5281/zenodo.25527758
+license: CC-BY-4.0
 authors:
   - name: beBee
     website: https://bebee.com
 url: https://bebee.com/us/research/global-salary-skills-index-2026
-license: CC-BY-4.0
+repository-code: https://github.com/jcamara-oink/bebee-mcp-docs
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25527758
+    description: "Version v2.0.0-observed DOI on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.25495569
+    description: "Concept DOI (always resolves to latest version on Zenodo)"
+  - type: url
+    value: https://huggingface.co/datasets/bebeeplatform/bebee-global-salary-skills-index-2026
+    description: "Hugging Face dataset mirror (CC BY 4.0)"
+  - type: url
+    value: https://bebee.com/api/ai/datasets/index.json
+    description: "Live machine-readable dataset catalog JSON"
+keywords:
+  - salaries
+  - labor market
+  - job postings
+  - open data
+  - cc-by-4.0
+  - mcp

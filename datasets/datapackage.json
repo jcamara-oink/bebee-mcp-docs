@@ -18,6 +18,36 @@
   ],
   "resources": [
     {
+      "name": "observed-salaries-by-country-v2-readme",
+      "path": "README-v2.md",
+      "format": "md",
+      "version": "2.0.0-observed"
+    },
+    {
+      "name": "observed-salaries-by-country-v2-json",
+      "path": "observed-salaries-by-country-v2.json",
+      "format": "json",
+      "version": "2.0.0-observed",
+      "methodology": "observed_explicit_annual_advertised_min_only",
+      "containsFallback": false,
+      "cutoffDate": "2026-12-22",
+      "totalObservedRecords": 191964,
+      "totalPortalCountries": 99,
+      "doi": "10.5281/zenodo.25527758"
+    },
+    {
+      "name": "observed-salaries-by-country-v2-csv",
+      "path": "observed-salaries-by-country-v2.csv",
+      "format": "csv",
+      "version": "2.0.0-observed",
+      "methodology": "observed_explicit_annual_advertised_min_only",
+      "containsFallback": false,
+      "cutoffDate": "2026-12-22",
+      "totalObservedRecords": 191964,
+      "totalPortalCountries": 99,
+      "doi": "10.5281/zenodo.25527758"
+    },
+    {
       "name": "salary-benchmarks",
       "path": "bebee-global-salary-benchmarks-2026.csv",
       "format": "csv"
@@ -26,6 +56,29 @@
       "name": "skill-premiums",
       "path": "bebee-skill-premiums-2026.csv",
       "format": "csv"
+    }
+  ],
+  "version": "2.0.0-observed",
+  "doi": "10.5281/zenodo.25527758",
+  "conceptDoi": "10.5281/zenodo.25495569",
+  "updated": "2026-12-22",
+  "description": "Open labor market datasets from beBee (CC BY 4.0), including Observed Salary Benchmarks v2 (191,964 explicit annual advertised minimum job postings across 99/99 portal markets, 286 country/currency rows, zero modeled fallbacks) alongside legacy v1 benchmark CSVs.",
+  "mirrors": [
+    {
+      "name": "Zenodo v2 (DOI)",
+      "url": "https://doi.org/10.5281/zenodo.25527758"
+    },
+    {
+      "name": "Zenodo Concept DOI",
+      "url": "https://doi.org/10.5281/zenodo.25495569"
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/datasets/bebeeplatform/bebee-global-salary-skills-index-2026"
+    },
+    {
+      "name": "beBee Live Catalog",
+      "url": "https://bebee.com/api/ai/datasets/index.json"
     }
   ]
 }
